@@ -1,0 +1,30 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.2.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CourierService", "CourierService\CourierService.csproj", "{DB2A4EFF-3EC3-2F9D-3484-7252DE2F76BB}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CourierService.Tests", "CourierService.Tests\CourierService.Tests.csproj", "{7FC35C92-7F15-2063-CB04-EED7805E208C}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{DB2A4EFF-3EC3-2F9D-3484-7252DE2F76BB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{DB2A4EFF-3EC3-2F9D-3484-7252DE2F76BB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{DB2A4EFF-3EC3-2F9D-3484-7252DE2F76BB}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{DB2A4EFF-3EC3-2F9D-3484-7252DE2F76BB}.Release|Any CPU.Build.0 = Release|Any CPU
+		{7FC35C92-7F15-2063-CB04-EED7805E208C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7FC35C92-7F15-2063-CB04-EED7805E208C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7FC35C92-7F15-2063-CB04-EED7805E208C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7FC35C92-7F15-2063-CB04-EED7805E208C}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {4034EF6B-00D7-4DE7-8FB8-0B5EAEC658CB}
+	EndGlobalSection
+EndGlobal
