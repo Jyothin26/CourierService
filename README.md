@@ -45,7 +45,7 @@ The solution follows a standard .NET project structure, separating application c
 
 1.  **Clone the repository:**
     ```bash
-    git clone <your-repository-url>
+    git clone https://github.com/Jyothin26/CourierService.git
     cd CourierService
     ```
 
